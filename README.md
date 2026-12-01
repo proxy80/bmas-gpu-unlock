@@ -33,8 +33,8 @@ Licenses are cryptographically bound (Ed25519) to your host's 32-character machi
 
 | Edition | Price | Scope |
 | :--- | :--- | :--- |
-| **Workstation Edition** | **$39** (One-Time) | Single Linux workstation / node |
-| **Pro Multi-GPU Server** | **$129** (One-Time) | Single server chassis containing **4–8 GPUs** |
+| **Workstation Edition** | **$39** (One-Time) | Single-GPU Linux workstation (**1 GPU**) |
+| **Pro Multi-GPU Server** | **$129** (One-Time) | Single server or workstation chassis containing **2–8 GPUs** |
 
 ### Activation Steps
 1. Run **Stage 1 (Pre-Flight)** and click **Copy** next to your 32-character Host Fingerprint.
@@ -48,7 +48,7 @@ Download `bmas-gpu-unlock-control-plane-1.0.0-linux-x86_64.tar.gz` from **GitHub
 
     tar -xzf bmas-gpu-unlock-control-plane-1.0.0-linux-x86_64.tar.gz
     cd bmas-gpu-unlock-control-plane-1.0.0
-    sudo ./start_control_plane.sh
+    sudo ./run_bmas_control_plane.sh
 
 Then open **`http://<your-host-ip>:19070`** in your browser.
 
